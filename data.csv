@@ -1,0 +1,11 @@
+Tenure,MonthlyCharges,ContractType,InternetService,Churn
+1,29.85,Month-to-month,DSL,Yes
+12,56.95,One year,Fiber optic,No
+24,89.10,Two year,Fiber optic,No
+3,42.30,Month-to-month,DSL,Yes
+36,70.50,Two year,DSL,No
+6,60.20,Month-to-month,Fiber optic,Yes
+18,55.00,One year,DSL,No
+2,75.25,Month-to-month,Fiber optic,Yes
+48,65.80,Two year,DSL,No
+5,80.00,Month-to-month,Fiber optic,Yes
